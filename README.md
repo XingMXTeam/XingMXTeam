@@ -45,7 +45,7 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>⚡ <a href="https://github.com/XingMXTeam/agent-skills">momo-agent-skills</a></h3>
+      <h3>⚡ <a href="https://github.com/XingMXTeam/agent-skills">ShipProof</a></h3>
       <p><strong>27 Battle-Tested Agent Skills + v0.13 Deep Evaluator</strong></p>
       <p>Works with <strong>Antigravity, Claude Code, Codex &amp; Cursor</strong>. Live trend-scouted UI variants, brownfield contract guards, executable logic + PBT &amp; 3-layer browser proof.</p>
       <p><a href="https://skills.maoxunxing.com/"><strong>→ Launch Interactive Workflow ↗</strong></a></p>
