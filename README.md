@@ -45,9 +45,9 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>⚡ <a href="https://github.com/XingMXTeam/agent-skills">ShipProof</a></h3>
-      <p><strong>27 Battle-Tested Agent Skills + v0.13 Deep Evaluator</strong></p>
-      <p>Works with <strong>Antigravity, Claude Code, Codex &amp; Cursor</strong>. Live trend-scouted UI variants, brownfield contract guards, executable logic + PBT &amp; 3-layer browser proof.</p>
+      <h3>🛡️ <a href="https://github.com/XingMXTeam/ShipProof">ShipProof</a></h3>
+      <p><strong>Verifiable AI Delivery &amp; 3-Layer Evaluator (27 Skills)</strong></p>
+      <p>Works with <strong>Antigravity, Claude Code, Codex &amp; Cursor</strong>. Zero self-grading: code/schema/PBT gates, real browser DOM proof, SHA-256 lock &amp; live UI variants.</p>
       <p><a href="https://skills.maoxunxing.com/"><strong>→ Launch Interactive Workflow ↗</strong></a></p>
     </td>
     <td width="33%" valign="top">
@@ -97,5 +97,5 @@
 - **📧 Email**: `me@maoxunxing.com` · **💬 WeChat**: `maoxunxing`
 
 <div align="center">
-  <sub>If any of my open-source skills or tools saved you hours of debugging, drop a ⭐ on <a href="https://github.com/XingMXTeam/agent-skills"><strong>XingMXTeam/agent-skills</strong></a>!</sub>
+  <sub>If any of my open-source tools saved you hours of debugging, drop a ⭐ on <a href="https://github.com/XingMXTeam/ShipProof"><strong>XingMXTeam/ShipProof</strong></a>!</sub>
 </div>
